@@ -3,7 +3,7 @@
 **An O(1)-memory neural runtime.** Fixed-size recurrent state, no growing KV cache: context
 length changes the work you do, never the memory you hold.
 
-[![PyPI](https://img.shields.io/pypi/v/sara.svg)](https://pypi.org/project/sara/)
+[![PyPI](https://img.shields.io/pypi/v/sara.svg)](https://pypi.org/project/syclient-sara/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-Syclient-yellow)](https://huggingface.co/Syclient)
 [![Tests](https://img.shields.io/badge/tests-passing-brightgreen.svg)](tests)
@@ -43,7 +43,7 @@ throughput depends on your kernels and hardware.</sub>
 ## Install
 
 ```bash
-pip install sara               # torch + numpy only
+pip install syclient-sara               # torch + numpy only
 pip install "sara[hf]"         # + transformers / accelerate / huggingface-hub
 ```
 
