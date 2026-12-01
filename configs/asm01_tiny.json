@@ -1,0 +1,21 @@
+{
+  "model_type": "sara",
+  "vocab_size": 1024,
+  "n_layers": 4,
+  "d_model": 128,
+  "expand": 2,
+  "n_heads": 4,
+  "k": 4,
+  "nb": 8,
+  "d_conv": 4,
+  "working_half_life_range": [16.0, 64.0],
+  "episodic_half_life_range": [2048.0, 8192.0],
+  "episodic_gate_bias_init": -2.0,
+  "write_norm": "none",
+  "use_chunkwise": true,
+  "chunk_size": 64,
+  "use_mlp": true,
+  "mlp_ratio": 2.6666666666666665,
+  "tie_word_embeddings": true,
+  "initializer_range": 0.02
+}

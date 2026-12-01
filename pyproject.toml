@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sara"
+version = "0.1.0"
+description = "Sara - O(1)-memory neural runtime: hippocampal core, synaptic fast weights, episodic memory, and the SaraConnectome"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Mert Miraç Kaplan", email = "mert@syclientlabs.com" }]
+keywords = [
+    "sara",
+    "sara-brain",
+    "connectome",
+    "state-space-model",
+    "linear-attention",
+    "delta-rule",
+    "episodic-memory",
+    "associative-recall",
+    "pytorch",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.2.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+hf = [
+    "transformers>=4.40.0",
+    "accelerate>=0.28.0",
+    "huggingface-hub>=0.23.0",
+]
+dev = [
+    "pytest",
+    "build",
+    "twine",
+]
+vault = [
+    "cryptography>=41.0",
+    "safetensors>=0.4.0",
+]
+
+[project.urls]
+Homepage = "https://syclientlabs.com"
+Repository = "https://github.com/Syclient/sara"
+Models = "https://huggingface.co/Syclient"
+
+[project.scripts]
+sara-bench = "sara.cli.bench:main"
+sara-verify = "sara.cli:verify_main"
+sara-benchmark = "sara.cli:benchmark_main"
+sara-train = "sara.cli:train_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["sara*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+pythonpath = ["src"]

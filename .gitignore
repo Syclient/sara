@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+sdist/
+MANIFEST
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+venv*/
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Secrets and local environment
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.jks
+
+# Model weights and binary artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.whl
+*.onnx
+
+# Local logs and run outputs
+*.log
+runs/
+wandb/
+lightning_logs/
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
